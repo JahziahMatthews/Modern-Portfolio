@@ -1,0 +1,120 @@
+:root {
+    --bg: #0e0e11;
+    --text: #eaeaf0;
+    --muted: #a1a1b3;
+    --accent: #6cf2c2;
+    --card: #16161d;
+  }
+
+  [data-theme="light"] {
+    --bg: #f7f7fb;
+    --text: #121212;
+    --muted: #555;
+    --accent: #4f46e5;
+    --card: #ffffff;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    
+  }
+
+  html, body {
+    overflow-x: hidden;
+  }  
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+
+ header { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    border-bottom: 2px solid black; /* work on this area */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  }
+
+  .logo {
+    font-weight: 600;
+    font-size: 1.1rem;
+  }
+
+  .theme-toggle {
+    cursor: pointer;
+    border: none;
+    background: var(--card);
+    color: var(--text);
+    padding: 0.6rem 1rem;
+    border-radius: 999px;
+    transition: transform 0.2s ease, background 0.3s ease;
+  }
+
+  .theme-toggle:hover {
+    transform: scale(1.05);
+  }
+
+  .hero {
+    min-height: calc(100vh - 90px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+
+  .hero span {
+    color: var(--accent);
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+    color: var(--muted);
+    max-width: 520px;
+    margin-bottom: 2.5rem;
+  }
+
+  .cta {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--bg);
+    background: var(--accent);
+    padding: 0.9rem 1.6rem;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  }
+
+  .name{
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .name:hover{
+    transform: scale(1.08);
+  }
+
+
+  @media (max-width: 600px) {
+    header {
+      padding: 1rem 1.5rem;
+    }
+  } 
